@@ -6,7 +6,7 @@
 
 I combine architecture, landscape architecture, and interactive technology to develop human-centred digital environments and research prototypes.
 
-My current research explores bioadaptive environments, physiological computing, embodied data, and interactive 3D systems. I use Unity, C#, JavaScript, Three.js, and WebGL to translate complex information into accessible spatial and visual experiences.
+My current research focuses on traceable, performance-aware human-AI co-design for constructed environments, building on earlier published work in physiological computing (ACM ISS 2026) and VR depth perception (eCAADe 2023). I use Unity, C#, JavaScript, Three.js, and WebGL to translate complex information into accessible spatial and visual experiences.
 
 I am particularly interested in human–AI collaboration, computational design, and interactive tools that help designers and communities understand urban environments, spatial data, design constraints, and AI-generated proposals.
 
@@ -20,39 +20,67 @@ I am particularly interested in human–AI collaboration, computational design, 
 - XR, serious games, and embodied interaction
 - User research and human-centred evaluation
 
-## Featured Research and Projects
+## Publications
 
-### BioTerrarium
+### ACM
 
-A heart-rate-driven biofeedback environment developed in Unity. The project investigates how physiological signals can influence the visual and environmental dynamics of an interactive game world.
+**Reading a Remote Teammate's Body: A Body-Worn Sensing Interface for Group Coordination in a Distributed Interactive Space**
+Roman Jahandideh, Aran Jahandideh, Steve DiPaola. *Companion Proceedings of the ACM Conference on Interactive Surfaces and Spaces (ISS Companion '26)*, Turin, Italy, 2026.
 
-[View repository](https://github.com/RomanJahandideh/embedding-physiological-environments)
+Apple Watch heart rate and HRV shared as animated ambient icons between remote teammates, validated in an icon study and tested in a live Unity cooperative-play study.
 
-### Reading a Remote Teammate's Body
+[DOI: 10.1145/3845796.3859311](https://doi.org/10.1145/3845796.3859311) · [Project page](https://romanjahandideh.com/projects/reading-a-remote-teammates-body.html) · [Paper source](https://github.com/RomanJahandideh/reading-a-remote-teammates-body) · [Multiplayer prototype](https://github.com/RomanJahandideh/teammate-experiment-unity) · [Icon validation system](https://github.com/RomanJahandideh/HR-HRV-experiment-design-and-data-collection-system) · [Study website](https://biofeedbackexperiment.netlify.app/)
 
-An HCI research project investigating the visual communication of a remote teammate's heart rate and heart-rate variability through animated icons, evaluated in a live multiplayer cooperative-play study.
+### eCAADe
 
-[View paper repository](https://github.com/RomanJahandideh/reading-a-remote-teammates-body)  
-[View multiplayer prototype](https://github.com/RomanJahandideh/teammate-experiment-unity)
+**Creating Immersive Virtual Landscapes: A User-Centered Approach to Enhance Depth Perception in Head-Mounted Displays**
+Roman Jahandideh, Aran Jahandideh, Ikhwan Kim. *Proceedings of the 41st International Conference on Education and Research in Computer Aided Architectural Design in Europe (eCAADe 2023)*, Volume 1, pp. 149 to 158.
 
-### HR–HRV Experiment System
+How transparency, colour and luminance change depth judgements of transparent objects in VR headsets (60 participants, pairwise comparison, Unreal Engine 4.27, Quest 2). Virtual Landscape Design Lab, Istanbul Technical University.
 
-A web-based research platform designed for validating animated physiological-data representations and collecting participant responses.
+[DOI: 10.52842/conf.ecaade.2023.1.149](https://doi.org/10.52842/conf.ecaade.2023.1.149) · [CumInCAD](http://papers.cumincad.org/cgi-bin/works/paper/ecaade2023_198) · [Project page](https://romanjahandideh.com/projects/immersive-virtual-landscapes.html)
 
-[View repository](https://github.com/RomanJahandideh/HR-HRV-experiment-design-and-data-collection-system)  
-[View research website](https://biofeedbackexperiment.netlify.app/)
+## Human-AI Co-Design for Constructed Environments (GenEnv-focused)
+
+Independent research prototypes on traceable, performance-aware human-AI co-design, aligned with the research themes of the GenEnv Lab (UBC School of Architecture and Landscape Architecture). They are my own work and are not affiliated with or endorsed by the lab.
+
+| Project | What it is | Links |
+|---|---|---|
+| **Performance Provenance Atlas** | Interactive research atlas: traceable agentic co-design for performance-aware constructed environments | [Live](https://romanjahandideh.github.io/performance-provenance-atlas/) · [Code](https://github.com/RomanJahandideh/performance-provenance-atlas) |
+| **FeltForm** | Embodied human-AI microclimate co-designer for early landscape and massing design, with study conditions, evidence ledger and replay console (illustrative proxies, no study results yet) | [Live](https://romanjahandideh.github.io/feltform/) · [Project page](https://romanjahandideh.com/projects/feltform.html) · [Code](https://github.com/RomanJahandideh/feltform) |
+| **CommonGround** | Evidence-grounded AI mediation for three-stakeholder urban co-design (pre-study protocol; participant study not yet run) | [Project page](https://romanjahandideh.com/projects/commonground.html) · [Protocol paper (PDF)](https://romanjahandideh.com/assets/pdf/commonground-acm-study-protocol.pdf) |
+| **Environmental Massing Agents** | Multi-agent MCP design study: a generator and solar, carbon, wind and yield critics on a real Vancouver view-corridor site | [Project page](https://romanjahandideh.com/projects/environmental-massing-agents.html) · [Code](https://github.com/RomanJahandideh/environmental-massing-agents) |
+| **Vancouver View Corridor Massing** | Rhino/Grasshopper massing trimmed by a City-protected view corridor's sloped geodetic ceiling | [Project page](https://romanjahandideh.com/projects/vancouver-view-corridor-massing.html) · [Code](https://github.com/RomanJahandideh/vancouver-view-corridor-massing) |
+| **Parametric Massing Generator** | Buildable massing envelope from lot size, setbacks, height limit and FAR | [Live](https://romanjahandideh.github.io/parametric-massing-generator/) · [Project page](https://romanjahandideh.com/projects/parametric-massing-generator.html) · [Code](https://github.com/RomanJahandideh/parametric-massing-generator) |
+| **Zoning Literacy Assistant** | Plain-language zoning answers grounded only in a bylaw excerpt, quoting its source and saying "not covered" instead of guessing | [Live](https://romanjahandideh.github.io/zoning-literacy-assistant/) · [Project page](https://romanjahandideh.com/projects/zoning-literacy-assistant.html) · [Code](https://github.com/RomanJahandideh/zoning-literacy-assistant) |
+| **CurveWeave** | Intent-aware repair of architectural 3D curve networks with feature-preserving patch reconstruction | [Live](https://romanjahandideh.github.io/curveweave/) · [Code](https://github.com/RomanJahandideh/curveweave) |
+| **Vancouver Climate Futures** | Climate serious game for real Vancouver places, grounded in cited City of Vancouver data | [Live](https://romanjahandideh.github.io/vancouver-climate-futures/) · [Project page](https://romanjahandideh.com/projects/vancouver-climate-futures.html) · [Code](https://github.com/RomanJahandideh/vancouver-climate-futures) |
+
+## HCI Research: Physiological Computing and VR
+
+### BioTerrarium: Embedding Physiological Environments
+
+A heart-rate-driven biofeedback environment in Unity, investigating how physiological signals can shape the visual and environmental dynamics of a game world. Manuscript under revision.
+
+[Project page](https://romanjahandideh.com/projects/embedding-physiological-environments.html) · [Code](https://github.com/RomanJahandideh/embedding-physiological-environments)
 
 ### Testing Cybersickness in Passive and Active VR Locomotion
 
-A research study run through the iSpace Research Lab (Simon Fraser University), comparing passive and active VR locomotion using an open-source cybersickness benchmark across SteamVR headsets.
+A study run through the iSpace Research Lab (Simon Fraser University), comparing passive and active VR locomotion with an open-source cybersickness benchmark across SteamVR headsets.
 
-[View repository](https://github.com/RomanJahandideh/VRSickness_Benchmark)
+[Project page](https://romanjahandideh.com/projects/vr-cybersickness.html) · [Code](https://github.com/RomanJahandideh/VRSickness_Benchmark)
+
+### Optimizing Eye-Tracking Locomotion in Virtual Environments
+
+Gaze-guided locomotion, comfort and spatial understanding in virtual architectural and landscape environments. Submitted to CAADRIA 2024.
+
+[Project page](https://romanjahandideh.com/projects/eye-tracking-locomotion.html)
 
 ### A Portfolio You Walk Through
 
-A twelve-level architectural walking game built in p5.js and WebGL that replaces a static CV: completing each level's spatial puzzle is what unlocks the next chapter of information.
+A twelve-level architectural walking game in p5.js and WebGL that replaces a static CV: each level's spatial puzzle unlocks the next chapter of information.
 
-[View repository](https://github.com/RomanJahandideh/gamified-portfolio) · [Play the game](https://romanjahandideh.com/game/index.html)
+[Play the game](https://romanjahandideh.com/game/index.html) · [Project page](https://romanjahandideh.com/projects/gamified-portfolio.html) · [Code](https://github.com/RomanJahandideh/gamified-portfolio)
 
 ## Portfolio
 
